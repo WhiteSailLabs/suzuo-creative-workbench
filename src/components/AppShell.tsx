@@ -49,7 +49,7 @@ export function AppShell({ view, onNavigate, projects, projectId, project, onSel
       @media(max-width:720px){.global-header{padding:12px;gap:10px}.global-nav{order:3;flex-basis:100%}.global-nav button{font-size:12px;padding:8px}.project-context select{max-width:180px}.app-page{padding:16px}.project-create{grid-template-columns:1fr;gap:15px}.project-create-controls{grid-template-columns:1fr}.project-create-controls button{width:100%}}
     `}</style>
     <header className="global-header">
-      <div className="brand"><span className="brand-seal">苏</span><strong>苏作创意台</strong></div>
+      <div className="brand"><span className="brand-seal">作</span><strong>作创意台</strong></div>
       <nav className="global-nav" aria-label="全局导航">{navigation.map(([id, label]) => <button key={id} aria-current={view === id ? 'page' : undefined} onClick={() => onNavigate(id)}>{label}</button>)}</nav>
       <div className="project-context">
         <label><select aria-label="当前项目" value={projectId} onChange={event => onSelectProject(event.target.value)}>{!options.some(item => item.id === projectId) && <option value={projectId}>正在读取项目</option>}{options.map(item => <option key={item.id} value={item.id}>{item.name}</option>)}</select></label>

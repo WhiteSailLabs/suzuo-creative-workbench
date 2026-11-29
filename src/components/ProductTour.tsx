@@ -46,7 +46,7 @@ export function ProductTour({ open, onClose }: ProductTourProps) {
     <section className="product-tour" role="dialog" aria-modal="true" aria-label="产品导览" aria-describedby="product-tour-description">
       <header className="product-tour-header">
         <div>
-          <span className="eyebrow">苏作创意台</span>
+          <span className="eyebrow">作创意台</span>
           <p className="product-tour-progress">第 {step + 1} 步，共 {steps.length} 步</p>
         </div>
         <button ref={closeButton} className="icon-button" type="button" aria-label="关闭导览" onClick={() => onClose('close')}>×</button>

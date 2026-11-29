@@ -44,7 +44,7 @@ def find_catalog_resources(query):
     results = []
     for rid, title, description, image_url, tags in SUZHOU_CATALOG:
         if not q or any(tag.lower() in q for tag in tags) or any(tag.lower() in q for tag in title):
-            results.append({'id': rid, 'title': title, 'description': description, 'source_url': '', 'image_url': image_url, 'license': '苏作素材库 · 本地', 'source': '苏州素材引擎', 'agent_reason': f'与“{query}”中的文化或材质线索相关', 'design_translation': description})
+            results.append({'id': rid, 'title': title, 'description': description, 'source_url': '', 'image_url': image_url, 'license': '本地素材库', 'source': '苏州素材引擎', 'agent_reason': f'与“{query}”中的文化或材质线索相关', 'design_translation': description})
     return results
 
 def find_local_resources(workspace, query):
