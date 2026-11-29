@@ -78,5 +78,25 @@
     "source_url": "https://www.sohu.com/a/477558761_121164478",
     "source": "搜狐·昆曲报道",
     "license": "来源页摄影作品·展示参考"
+  },
+  {
+    "id": "yitong:heritage-1",
+    "project": "yitong",
+    "title": "苏州园林花窗·冰裂纹（AI 参考图）",
+    "description": "AI 生成的花窗文化原型参考图，用于冰裂纹分格逻辑与镂空背板参考；非文物摄影，对外使用需替换为有出处的实拍。",
+    "image_url": "/api/workbench/projects/prj_yitong_display/files/yt_heritage_1.png",
+    "source_url": "",
+    "source": "苏作创意台 · AI 生成",
+    "license": "AI 生成 · 演示参考"
+  },
+  {
+    "id": "yitong:heritage-2",
+    "project": "yitong",
+    "title": "苏州园林花窗·海棠纹（AI 参考图）",
+    "description": "AI 生成的花窗文化原型参考图，用于海棠纹单元与陈列框景参考；非文物摄影，对外使用需替换为有出处的实拍。",
+    "image_url": "/api/workbench/projects/prj_yitong_display/files/yt_heritage_2.png",
+    "source_url": "",
+    "source": "苏作创意台 · AI 生成",
+    "license": "AI 生成 · 演示参考"
   }
 ]

@@ -1,0 +1,53 @@
+/* 可持续材料与施工面板：沿用工作台现有色板（松绿 #496c5b、灰绿文字、浅米底卡片）。 */
+.sustain-panel{padding:22px;min-width:0}
+.sustain-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+.sustain-head h3{margin:6px 0 4px}
+.sustain-head p{margin:0;color:#7a867f;font-size:12px}
+.sustain-export{display:flex;gap:8px;flex-shrink:0}
+.sustain-export a{font-size:12px;padding:8px 11px;border-radius:8px;background:#f4f2ea;color:#57645a;text-decoration:none;border:1px solid #e3e5dc}
+.sustain-export a:hover{background:#eef2e9;color:#496c5b}
+.sustain-demo{margin:14px 0 0;padding:10px 12px;font-size:12px;line-height:1.7;color:#86613b;background:#f4eee5;border-left:3px solid #ac8255;border-radius:8px}
+.sustain-meta{display:flex;justify-content:space-between;gap:10px;margin:12px 0;color:#899389;font-size:11px}
+.sustain-tabs{display:flex;gap:6px;margin-bottom:14px}
+.sustain-tabs button{font-size:12px;padding:7px 11px;border-radius:8px;background:#f0f1eb;color:#68776b}
+.sustain-tabs button.active{background:#dfeade;color:#496c5b}
+.sustain-split{display:grid;grid-template-columns:minmax(170px,220px) minmax(0,1fr);gap:14px}
+.sustain-components{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.sustain-components button{width:100%;text-align:left;display:grid;gap:4px;padding:11px 12px;border-radius:10px;background:#f6f6f1;color:#405c49;border:1px solid transparent}
+.sustain-components button.active{background:#eef2e9;border-color:#cfdccd}
+.sustain-components small{color:#7a867f;font-size:11px}
+.sustain-detail h4{margin:2px 0 10px;font-size:14px}
+.sustain-facts,.sustain-props{margin:0;display:grid;gap:6px}
+.sustain-facts div,.sustain-props div{display:grid;grid-template-columns:72px 1fr;gap:8px;font-size:12px;line-height:1.6}
+.sustain-facts dt,.sustain-props dt{color:#899389}
+.sustain-facts dd,.sustain-props dd{margin:0;color:#405c49}
+.sustain-candidates{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px;margin-top:14px}
+.sustain-candidate{padding:13px;border-radius:12px;background:#fbfbf8;border:1px solid #e3e5dc}
+.sustain-candidate.recommended{border-color:#b9cdb8;background:#f5f8f2}
+.sustain-candidate-head{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:13px}
+.sustain-candidate-head strong{margin-right:auto}
+.sustain-recommend{font-size:10px;padding:3px 6px;border-radius:5px;background:#496c5b;color:#fff}
+.sustain-verdict{font-size:10px;padding:3px 6px;border-radius:5px;background:#f0f1eb;color:#68776b}
+.sustain-verdict.verdict-feasible{background:#dfeade;color:#496c5b}
+.sustain-verdict.verdict-conditional{background:#f4eee5;color:#86613b}
+.sustain-verdict.verdict-not_recommended{background:#f3e4df;color:#9a3d2d}
+.sustain-reason{font-size:12px;line-height:1.7;color:#57645a;margin:8px 0}
+.sustain-sources{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;font-size:11px}
+.sustain-sources a{color:#496c5b}
+.sustain-sources span{color:#a0a89f}
+.sustain-table-wrap{overflow-x:auto}
+.sustain-table{width:100%;border-collapse:collapse;font-size:12px}
+.sustain-table th{text-align:left;font-weight:500;color:#899389;padding:8px;border-bottom:1px solid #e3e5dc}
+.sustain-table td{padding:9px 8px;border-bottom:1px solid #eef0ea;color:#405c49;vertical-align:top}
+.sustain-construction{display:grid;gap:10px}
+.sustain-construction article{padding:13px;border-radius:12px;background:#fbfbf8;border:1px solid #e3e5dc}
+.sustain-construction h4{margin:0 0 8px;font-size:13px;display:flex;gap:8px;align-items:baseline}
+.sustain-construction h4 small{color:#7a867f;font-weight:400}
+.sustain-warnings{margin:12px 0 0;padding-left:18px;color:#86613b;font-size:11px}
+.sustain-empty{color:#8a958c;font-size:13px}
+.guided-view-switch{display:flex;gap:4px;padding:3px;background:#f0f1eb;border-radius:9px}
+.guided-view-switch button{font-size:12px;padding:6px 10px;border-radius:7px;background:transparent;color:#68776b}
+.guided-view-switch button.active{background:#fff;color:#496c5b;box-shadow:0 1px 3px rgba(50,56,50,.08)}
+.guided-sustain{grid-column:2/-1;min-width:0}
+.safe-image-placeholder{display:grid;place-items:center;min-height:120px;width:100%;border-radius:10px;background:repeating-linear-gradient(135deg,#f4f4ef 0 10px,#eff0ea 10px 20px);color:#9aa39a;font-size:12px}
+@media(max-width:1000px){.guided-sustain{grid-column:1/-1}.sustain-split{grid-template-columns:1fr}}

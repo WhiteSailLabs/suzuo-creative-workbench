@@ -24,11 +24,13 @@ def find_real_project_resources(query, project_id=''):
         'garden': ('园林', '漏景', '香插', '陶瓷'),
         'silk': ('丝绸', '收纳', '织物', '苏绣'),
         'kunqu': ('昆曲', '水袖', '灯'),
+        'yitong': ('花窗', '漏窗', '冰裂', '海棠', '陈列', '展示', '道具', '香山帮'),
     }
     project_key = {
         'prj_suzhou_incense': 'incense',
         'prj_suzhou_silk_box': 'silk',
         'prj_kunqu_lamp': 'kunqu',
+        'prj_yitong_display': 'yitong',
     }.get(project_id, '')
     for item in entries:
         if project_key and item.get('project') != project_key: continue

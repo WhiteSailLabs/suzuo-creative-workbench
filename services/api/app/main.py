@@ -9,7 +9,11 @@ from typing import Any, Optional, Literal
 
 from fastapi import BackgroundTasks, FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import FileResponse
+from fastapi.responses import FileResponse, PlainTextResponse
+
+from .sustainability import SustainabilityUnavailable, assess_project, render_markdown
+import re
+import json as _json
 
 from .resources import search_resources, registry, resource_prompt
 from .config import settings
@@ -632,3 +636,42 @@ async def get_workbench_asset(artifact_id: str) -> FileResponse:
     if not target.is_file():
         raise HTTPException(404, "成果文件不存在")
     return FileResponse(target, media_type=artifact.get("media_type"))
+
+
+DEMO_FILE_NAME = re.compile(r"^[A-Za-z0-9_.-]+$")
+
+
+@app.get("/api/workbench/projects/{project_id}/files/{file_name}")
+async def get_demo_project_file(project_id: str, file_name: str) -> FileResponse:
+    """Serve a packaged demo file by name; missing files return 404 so the UI can show a placeholder."""
+    if not DEMO_FILE_NAME.match(project_id) or not DEMO_FILE_NAME.match(file_name) or file_name.startswith("."):
+        raise HTTPException(400, "文件名无效")
+    root = (Path(__file__).resolve().parents[3] / "mock-data" / project_id / "files").resolve()
+    target = (root / file_name).resolve()
+    if root not in target.parents or not target.is_file():
+        raise HTTPException(404, "演示文件尚未就绪")
+    return FileResponse(target)
+
+
+def _sustainability(project_id: str) -> dict[str, Any]:
+    require_project(project_id)
+    try:
+        return assess_project(project_id)
+    except SustainabilityUnavailable as exc:
+        raise HTTPException(404, str(exc)) from exc
+
+
+@app.get("/api/workbench/projects/{project_id}/sustainability")
+async def get_project_sustainability(project_id: str) -> dict[str, Any]:
+    return _sustainability(project_id)
+
+
+@app.get("/api/workbench/projects/{project_id}/sustainability/export")
+async def export_project_sustainability(project_id: str, format: Literal["md", "json"] = "md"):
+    result = _sustainability(project_id)
+    name = store.workspace_for_project(project_id)["project"].get("name", project_id)
+    filename = f"{project_id}_materials_construction.{format}"
+    headers = {"Content-Disposition": f'attachment; filename="{filename}"'}
+    if format == "json":
+        return PlainTextResponse(_json.dumps(result, ensure_ascii=False, indent=2), media_type="application/json; charset=utf-8", headers=headers)
+    return PlainTextResponse(render_markdown(result, name), media_type="text/markdown; charset=utf-8", headers=headers)

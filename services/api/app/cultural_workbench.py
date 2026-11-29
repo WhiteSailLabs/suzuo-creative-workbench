@@ -125,7 +125,7 @@ def create_seed_workspace() -> dict[str, Any]:
 
 
 def create_seed_workspaces() -> dict[str, dict[str, Any]]:
-    """Create three isolated demo projects with their own cultural context."""
+    """Create the isolated demo projects (incense, silk box, Kunqu lamp, Yitong display)."""
     incense = create_seed_workspace()
     workspaces = {incense["project"]["id"]: incense}
     demos = [
@@ -133,6 +133,8 @@ def create_seed_workspaces() -> dict[str, dict[str, Any]]:
          "将丝绸的经纬秩序转译为收纳盒表面与分格关系", "丝绸包覆与木质内胆", "分类收纳桌面小物"),
         ("prj_kunqu_lamp", "昆曲水袖 · 水袖桌面灯", "桌面灯", "水袖",
          "将水袖的流动意象转译为柔和曲面与光影层次", "半透明灯罩与稳定底座", "桌面氛围照明"),
+        ("prj_yitong_display", "邑通 · 花窗陈列架", "门店中岛陈列台与镂空背板屏风", "花窗",
+         "将苏州园林花窗（冰裂纹、海棠纹）转译为可拆装的镂空背板与陈列结构", "可回收材料（待可持续材料评估）", "门店商品陈列与空间分隔"),
     ]
     for project_id, name, product_type, cue, concept, material, function in demos:
         workspace = create_seed_workspace()
