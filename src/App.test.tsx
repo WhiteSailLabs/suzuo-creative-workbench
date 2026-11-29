@@ -20,7 +20,7 @@ describe('App', () => {
     vi.stubGlobal('fetch', vi.fn().mockResolvedValue({ ok: true, json: async () => workspace }))
     render(<App />)
 
-    expect(await screen.findByText('作创意台')).toBeInTheDocument()
+    expect(await screen.findByText('纹译')).toBeInTheDocument()
     expect(screen.getByText('园林一隅')).toBeInTheDocument()
     expect(document.body.textContent).not.toMatch(/服装|面料|领口/)
     await userEvent.click(screen.getByRole('button', { name: '工作台' }))
