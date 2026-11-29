@@ -14,6 +14,7 @@ from fastapi.responses import FileResponse, PlainTextResponse
 from .sustainability import SustainabilityUnavailable, assess_project, render_markdown
 import re
 import json as _json
+from pydantic import BaseModel
 
 from .resources import search_resources, registry, resource_prompt
 from .config import settings
@@ -675,3 +676,25 @@ async def export_project_sustainability(project_id: str, format: Literal["md", "
     if format == "json":
         return PlainTextResponse(_json.dumps(result, ensure_ascii=False, indent=2), media_type="application/json; charset=utf-8", headers=headers)
     return PlainTextResponse(render_markdown(result, name), media_type="text/markdown; charset=utf-8", headers=headers)
+
+
+class IceCrackRequest(BaseModel):
+    w: float = 900
+    h: float = 1800
+    frame: float = 40
+    cell_top: float = 110
+    cell_bottom: float = 260
+    bar: float = 12
+    tool: float = 6
+    seed: int = 7
+
+
+@app.post("/api/workbench/projects/{project_id}/patterns/ice-crack")
+def generate_ice_crack_pattern(project_id: str, payload: IceCrackRequest) -> dict[str, Any]:
+    """Parametric ice-crack lattice: preview PNG, cutting SVG and geometric readings (sync → threadpool)."""
+    from .ice_crack import IceCrackParams, generate
+    require_project(project_id)
+    try:
+        return generate(IceCrackParams(**payload.model_dump()))
+    except ValueError as exc:
+        raise HTTPException(422, str(exc)) from exc

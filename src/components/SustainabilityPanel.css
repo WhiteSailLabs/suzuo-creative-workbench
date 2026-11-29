@@ -51,3 +51,26 @@
 .guided-sustain{grid-column:2/-1;min-width:0}
 .safe-image-placeholder{display:grid;place-items:center;min-height:120px;width:100%;border-radius:10px;background:repeating-linear-gradient(135deg,#f4f4ef 0 10px,#eff0ea 10px 20px);color:#9aa39a;font-size:12px}
 @media(max-width:1000px){.guided-sustain{grid-column:1/-1}.sustain-split{grid-template-columns:1fr}}
+.sustain-export button{font-size:12px;padding:8px 11px;border-radius:8px;background:#496c5b;color:#fff}
+.sustain-export button:disabled{opacity:.5;cursor:default}
+.pattern-layout{display:grid;grid-template-columns:minmax(200px,250px) minmax(0,1fr) minmax(150px,190px);gap:16px;margin-top:16px;align-items:start}
+.pattern-controls{display:flex;flex-direction:column;gap:10px}
+.pattern-slider{display:grid;gap:4px;font-size:12px;color:#68776b}
+.pattern-slider>span{display:flex;justify-content:space-between}
+.pattern-slider strong{color:#405c49;font-weight:600;font-variant-numeric:tabular-nums}
+.pattern-slider input[type=range]{width:100%;accent-color:#496c5b}
+.pattern-seed{display:flex;gap:6px}
+.pattern-seed input{width:80px;border:1px solid #dce1d9;border-radius:8px;padding:5px 8px;font:inherit;color:#405c49;background:#fbfcf8}
+.pattern-seed button,.pattern-reset{font-size:12px;padding:6px 10px;border-radius:8px;background:#f0f1eb;color:#57645a}
+.pattern-reset{align-self:flex-start}
+.pattern-preview{position:relative;display:grid;place-items:center;min-height:360px;padding:12px;border-radius:12px;background:#f4f4f1;border:1px solid #e3e5dc}
+.pattern-preview img{max-width:100%;max-height:68vh;object-fit:contain;transition:opacity .2s ease}
+.pattern-preview img.is-busy{opacity:.55}
+.pattern-status{position:absolute;top:10px;right:12px;font-size:11px;color:#68776b;background:#fff;padding:3px 8px;border-radius:6px}
+.pattern-stats dl{margin:0;display:grid;gap:8px}
+.pattern-stats div{padding:10px 12px;border-radius:10px;background:#fbfbf8;border:1px solid #e3e5dc}
+.pattern-stats dt{font-size:11px;color:#899389}
+.pattern-stats dd{margin:2px 0 0;font-size:18px;color:#405c49;font-variant-numeric:tabular-nums}
+.pattern-stats p{font-size:11px;line-height:1.6;color:#8a958c;margin:8px 0 0}
+@media(max-width:1200px){.pattern-layout{grid-template-columns:minmax(200px,250px) minmax(0,1fr)}.pattern-stats{grid-column:1/-1}.pattern-stats dl{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}}
+@media(max-width:700px){.pattern-layout{grid-template-columns:1fr}}

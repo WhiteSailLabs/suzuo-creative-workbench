@@ -44,6 +44,8 @@ it('yitong project switches to the sustainability panel without losing the conve
   fireEvent.click(screen.getByRole('button', { name: '可持续材料与施工' }))
   expect(screen.getByRole('region', { name: '可持续材料与施工' })).toBeInTheDocument()
   expect(screen.queryByText('01 · 文化原型')).not.toBeInTheDocument()
+  fireEvent.click(screen.getByRole('button', { name: '参数化纹样' }))
+  expect(screen.getByRole('region', { name: '参数化纹样' })).toBeInTheDocument()
   fireEvent.click(screen.getByRole('button', { name: '文创方案' }))
   expect(screen.getByText('01 · 文化原型')).toBeInTheDocument()
   vi.restoreAllMocks()

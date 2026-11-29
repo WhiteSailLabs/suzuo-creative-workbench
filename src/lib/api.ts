@@ -69,3 +69,7 @@ export function sustainabilityExportUrl(projectId: string, format: 'md' | 'json'
 export function demoFileUrl(projectId: string, fileName: string) { return `${API_BASE_URL}${projectPath(projectId)}/files/${encodeURIComponent(fileName)}` }
 // Projects that ship with a sustainable-material dataset.
 export const sustainabilityProjectIds = ['prj_yitong_display']
+
+export type IceCrackParams = { w: number; h: number; frame: number; cell_top: number; cell_bottom: number; bar: number; tool: number; seed: number }
+export type IceCrackResult = { params: IceCrackParams; svg: string; preview_png: string; stats: { panel_mm: [number, number]; cells: number; holes: number; merged_solid: number; open_ratio: number; cut_length_m: number; note: string } }
+export function generateIceCrack(projectId: string, params: IceCrackParams) { return request<IceCrackResult>(`${projectPath(projectId)}/patterns/ice-crack`, post(params)) }
