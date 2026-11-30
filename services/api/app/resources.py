@@ -24,11 +24,13 @@ def find_real_project_resources(query, project_id=''):
         'garden': ('园林', '漏景', '香插', '陶瓷'),
         'silk': ('丝绸', '收纳', '织物', '苏绣'),
         'kunqu': ('昆曲', '水袖', '灯'),
+        'yitong': ('花窗', '漏窗', '冰裂', '海棠', '陈列', '展示', '道具', '香山帮'),
     }
     project_key = {
         'prj_suzhou_incense': 'incense',
         'prj_suzhou_silk_box': 'silk',
         'prj_kunqu_lamp': 'kunqu',
+        'prj_yitong_display': 'yitong',
     }.get(project_id, '')
     for item in entries:
         if project_key and item.get('project') != project_key: continue
@@ -42,7 +44,7 @@ def find_catalog_resources(query):
     results = []
     for rid, title, description, image_url, tags in SUZHOU_CATALOG:
         if not q or any(tag.lower() in q for tag in tags) or any(tag.lower() in q for tag in title):
-            results.append({'id': rid, 'title': title, 'description': description, 'source_url': '', 'image_url': image_url, 'license': '苏作素材库 · 本地', 'source': '苏州素材引擎', 'agent_reason': f'与“{query}”中的文化或材质线索相关', 'design_translation': description})
+            results.append({'id': rid, 'title': title, 'description': description, 'source_url': '', 'image_url': image_url, 'license': '本地素材库', 'source': '苏州素材引擎', 'agent_reason': f'与“{query}”中的文化或材质线索相关', 'design_translation': description})
     return results
 
 def find_local_resources(workspace, query):

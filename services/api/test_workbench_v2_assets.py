@@ -39,7 +39,7 @@ class WorkbenchAssetsTests(unittest.TestCase):
     def test_project_collection_and_creation(self):
         response = self.client.get('/api/workbench/projects')
         self.assertEqual(response.status_code, 200)
-        self.assertEqual(len(response.json()), 3)
+        self.assertEqual(len(response.json()), 4)
         created = self.client.post('/api/workbench/projects', json={'name': '茶器', 'product_type': '茶杯'})
         self.assertEqual(created.status_code, 201)
         workspace = created.json()

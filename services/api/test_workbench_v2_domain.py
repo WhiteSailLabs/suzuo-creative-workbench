@@ -17,12 +17,13 @@ class WorkbenchV2SeedTests(unittest.TestCase):
     def test_three_distinct_demos_have_direction_context_and_valid_output(self):
         workspaces = cultural_workbench.create_seed_workspaces()
         self.assertEqual(set(workspaces), {
-            'prj_suzhou_incense', 'prj_suzhou_silk_box', 'prj_kunqu_lamp',
+            'prj_suzhou_incense', 'prj_suzhou_silk_box', 'prj_kunqu_lamp', 'prj_yitong_display',
         })
         expected = {
             'prj_suzhou_incense': ('漏景香插', '漏景'),
             'prj_suzhou_silk_box': ('丝绸收纳盒', '丝绸'),
             'prj_kunqu_lamp': ('水袖桌面灯', '水袖'),
+            'prj_yitong_display': ('花窗陈列架', '花窗'),
         }
         culture_ids = []
         for project_id, (name, cultural_cue) in expected.items():
@@ -44,6 +45,7 @@ class WorkbenchV2SeedTests(unittest.TestCase):
             culture_ids.append({entry['id'] for entry in workspace['culture']})
         self.assertFalse(culture_ids[0] & culture_ids[1])
         self.assertFalse(culture_ids[1] & culture_ids[2])
+        self.assertFalse(culture_ids[2] & culture_ids[3])
         self.assertNotEqual(workspaces['prj_suzhou_silk_box']['brief_revisions'], workspaces['prj_kunqu_lamp']['brief_revisions'])
 
     def test_legacy_seed_still_returns_incense_and_fresh_state(self):
@@ -55,7 +57,7 @@ class WorkbenchV2SeedTests(unittest.TestCase):
 
     def test_store_initializes_all_demos_and_keeps_overridable_dictionary(self):
         store = MemoryStore()
-        self.assertEqual(len(store.workspaces), 3)
+        self.assertEqual(len(store.workspaces), 4)
         store.workspaces = {'prj_suzhou_incense': cultural_workbench.create_seed_workspace()}
         self.assertIsNone(store.workspace_for_project('prj_kunqu_lamp'))
 
@@ -126,7 +128,7 @@ class WorkbenchV2CreationTests(unittest.TestCase):
         for payload in ({}, {'name': ''}, {'name': ' \t\n '}, {'name': None}):
             with self.subTest(payload=payload), self.assertRaises(ValueError):
                 self.store.create_project(payload)
-        self.assertEqual(len(self.store.workspaces), 3)
+        self.assertEqual(len(self.store.workspaces), 4)
 
     def test_direction_creation_updates_active_context_and_copies_input(self):
         payload = {'name': '  框景  ', 'concept': '框取烟气', 'culture_ids': ['culture_fact_2'], 'material_ids': []}

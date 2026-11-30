@@ -1,0 +1,423 @@
+{
+  "project": {
+    "id": "prj_yitong_display",
+    "name": "邑通 · 花窗陈列架",
+    "product_type": "门店中岛陈列台与镂空背板屏风",
+    "stage": "reviewing",
+    "stage_status": "awaiting_confirmation",
+    "active_direction_id": "direction_prj_yitong_display",
+    "owner": "",
+    "collaborators": [],
+    "target_user": "品牌门店 / 商业展陈",
+    "use_scene": "门店中岛与背景墙",
+    "brief_revision": 3,
+    "candidate_version_id": "version_yt_v3",
+    "created_at": "2026-11-29T15:00:00+00:00",
+    "updated_at": "2026-11-29T15:00:00+00:00"
+  },
+  "active_direction_id": "direction_prj_yitong_display",
+  "directions": [
+    {
+      "id": "direction_prj_yitong_display",
+      "name": "花窗",
+      "concept": "将苏州园林花窗（冰裂纹、海棠纹）转译为可拆装的镂空背板与陈列结构",
+      "status": "draft",
+      "culture_ids": [
+        "prj_yitong_display_culture_bingliewen",
+        "prj_yitong_display_culture_haitangwen",
+        "prj_yitong_display_culture_xiangshanbang",
+        "prj_yitong_display_culture_translation"
+      ],
+      "material_ids": [],
+      "created_at": "2026-11-29T15:00:00+00:00",
+      "updated_at": "2026-11-29T15:00:00+00:00"
+    }
+  ],
+  "assets": [
+    {
+      "asset_id": "artifact_image_yt_concept_a",
+      "asset_type": "image",
+      "project_id": "prj_yitong_display",
+      "direction_id": "direction_prj_yitong_display",
+      "version_id": "version_yt_v1",
+      "title": "V1 image",
+      "status": "reviewing",
+      "source_asset_ids": [],
+      "source_turn_id": "turn_yt_3",
+      "source_culture_ids": [
+        "prj_yitong_display_culture_bingliewen",
+        "prj_yitong_display_culture_haitangwen",
+        "prj_yitong_display_culture_xiangshanbang",
+        "prj_yitong_display_culture_translation"
+      ],
+      "tags": [],
+      "created_at": "2026-11-29T15:00:00+00:00",
+      "updated_at": "2026-11-29T15:00:00+00:00",
+      "owner": "",
+      "rights_note": "AI 生成概念图，演示用",
+      "url": "/api/workbench/assets/artifact_image_yt_concept_a",
+      "media_type": "image/png"
+    },
+    {
+      "asset_id": "artifact_image_yt_concept_b",
+      "asset_type": "image",
+      "project_id": "prj_yitong_display",
+      "direction_id": "direction_prj_yitong_display",
+      "version_id": "version_yt_v2",
+      "title": "V2 image",
+      "status": "reviewing",
+      "source_asset_ids": [],
+      "source_turn_id": "turn_yt_3",
+      "source_culture_ids": [
+        "prj_yitong_display_culture_bingliewen",
+        "prj_yitong_display_culture_haitangwen",
+        "prj_yitong_display_culture_xiangshanbang",
+        "prj_yitong_display_culture_translation"
+      ],
+      "tags": [],
+      "created_at": "2026-11-29T15:00:00+00:00",
+      "updated_at": "2026-11-29T15:00:00+00:00",
+      "owner": "",
+      "rights_note": "AI 生成概念图，演示用",
+      "url": "/api/workbench/assets/artifact_image_yt_concept_b",
+      "media_type": "image/png"
+    },
+    {
+      "asset_id": "artifact_image_yt_final",
+      "asset_type": "image",
+      "project_id": "prj_yitong_display",
+      "direction_id": "direction_prj_yitong_display",
+      "version_id": "version_yt_v3",
+      "title": "V3 image",
+      "status": "reviewing",
+      "source_asset_ids": [],
+      "source_turn_id": "turn_yt_3",
+      "source_culture_ids": [
+        "prj_yitong_display_culture_bingliewen",
+        "prj_yitong_display_culture_haitangwen",
+        "prj_yitong_display_culture_xiangshanbang",
+        "prj_yitong_display_culture_translation"
+      ],
+      "tags": [],
+      "created_at": "2026-11-29T15:00:00+00:00",
+      "updated_at": "2026-11-29T15:00:00+00:00",
+      "owner": "",
+      "rights_note": "AI 生成概念图，演示用",
+      "url": "/api/workbench/assets/artifact_image_yt_final",
+      "media_type": "image/png"
+    },
+    {
+      "asset_id": "artifact_glb_yt_model",
+      "asset_type": "model_glb",
+      "project_id": "prj_yitong_display",
+      "direction_id": "direction_prj_yitong_display",
+      "version_id": "version_yt_v3",
+      "title": "V3 model_glb",
+      "status": "reviewing",
+      "source_asset_ids": [],
+      "source_turn_id": "turn_yt_3",
+      "source_culture_ids": [
+        "prj_yitong_display_culture_bingliewen",
+        "prj_yitong_display_culture_haitangwen",
+        "prj_yitong_display_culture_xiangshanbang",
+        "prj_yitong_display_culture_translation"
+      ],
+      "tags": [],
+      "created_at": "2026-11-29T15:00:00+00:00",
+      "updated_at": "2026-11-29T15:00:00+00:00",
+      "owner": "",
+      "rights_note": "AI 生成概念图，演示用",
+      "url": "/api/workbench/assets/artifact_glb_yt_model",
+      "media_type": "model/gltf-binary"
+    }
+  ],
+  "reviews": [],
+  "proposals": [],
+  "proposal_asset_ids": [],
+  "proposal_selection_explicit": false,
+  "brief_revisions": [
+    {
+      "revision": 0,
+      "confirmed": {
+        "product_type": "门店中岛陈列台与镂空背板屏风",
+        "culture_cues": "花窗（冰裂纹、海棠纹）",
+        "function": "门店商品陈列与空间分隔"
+      },
+      "assumptions": {
+        "use_scene": "商业门店 / 展陈空间",
+        "client": "展示道具与门店装修企业（OPC-P09 命题场景）"
+      },
+      "conflicts": [],
+      "missing": [
+        "dimensions",
+        "material",
+        "structure"
+      ],
+      "source_turn_id": null,
+      "created_at": "2026-11-29T15:00:00+00:00"
+    },
+    {
+      "revision": 1,
+      "confirmed": {
+        "product_type": "门店中岛陈列台与镂空背板屏风",
+        "culture_cues": "花窗（冰裂纹、海棠纹）",
+        "function": "门店商品陈列与空间分隔"
+      },
+      "assumptions": {
+        "use_scene": "商业门店 / 展陈空间",
+        "client": "展示道具与门店装修企业（OPC-P09 命题场景）"
+      },
+      "conflicts": [],
+      "missing": [
+        "dimensions",
+        "material",
+        "structure"
+      ],
+      "source_turn_id": "turn_yt_1",
+      "created_at": "2026-11-29T15:00:00+00:00"
+    },
+    {
+      "revision": 2,
+      "confirmed": {
+        "product_type": "门店中岛陈列台与镂空背板屏风",
+        "culture_cues": "花窗（冰裂纹、海棠纹）",
+        "function": "门店商品陈列与空间分隔",
+        "structure": "可拆装框架 + 插接背板"
+      },
+      "assumptions": {
+        "use_scene": "商业门店 / 展陈空间",
+        "client": "展示道具与门店装修企业（OPC-P09 命题场景）"
+      },
+      "conflicts": [],
+      "missing": [
+        "dimensions",
+        "material",
+        "structure"
+      ],
+      "source_turn_id": "turn_yt_2",
+      "created_at": "2026-11-29T15:00:00+00:00"
+    },
+    {
+      "revision": 3,
+      "confirmed": {
+        "product_type": "门店中岛陈列台与镂空背板屏风",
+        "culture_cues": "花窗（冰裂纹、海棠纹）",
+        "function": "门店商品陈列与空间分隔",
+        "structure": "可拆装框架 + 插接背板",
+        "material": "可回收板材（见可持续材料与施工评估）"
+      },
+      "assumptions": {
+        "use_scene": "商业门店 / 展陈空间",
+        "client": "展示道具与门店装修企业（OPC-P09 命题场景）"
+      },
+      "conflicts": [],
+      "missing": [
+        "dimensions"
+      ],
+      "source_turn_id": "turn_yt_3",
+      "created_at": "2026-11-29T15:00:00+00:00"
+    }
+  ],
+  "culture": [
+    {
+      "id": "prj_yitong_display_culture_bingliewen",
+      "kind": "fact",
+      "title": "冰裂纹花窗",
+      "statement": "冰裂纹是苏州园林花窗中真实存在的纹样，典型实例为拙政园“玉壶冰”半窗。冰裂纹归入砖细还是木作尚无单一权威结论，表述时只说“多以直线材料拼砌”。",
+      "source_title": "荔枝网《拙政园花窗之美：亦窗亦门亦景》",
+      "source_url": "http://news.jstv.com/a/20191221/157692446448.shtml",
+      "note": "出处由调研整理，未经人工复核；进入客户提案前需核验。",
+      "verified": false,
+      "kind_label": "文化事实"
+    },
+    {
+      "id": "prj_yitong_display_culture_haitangwen",
+      "kind": "fact",
+      "title": "海棠纹花窗",
+      "statement": "海棠纹（海棠式）是苏州园林花窗常见的“软景”纹样之一，常见于留园长廊漏窗。",
+      "source_title": "搜狐《带你认识九种苏州园林花窗》",
+      "source_url": "https://www.sohu.com/a/191500120_410481",
+      "note": "出处由调研整理，未经人工复核；进入客户提案前需核验。",
+      "verified": false,
+      "kind_label": "文化事实"
+    },
+    {
+      "id": "prj_yitong_display_culture_xiangshanbang",
+      "kind": "fact",
+      "title": "香山帮营造技艺",
+      "statement": "香山帮传统建筑营造技艺于 2006 年列入第一批国家级非物质文化遗产名录（传统技艺，编号 Ⅷ-27，申报地区江苏省苏州市）。",
+      "source_title": "中国非物质文化遗产网",
+      "source_url": "https://www.ihchina.cn/mujiegou_detail/19694.html",
+      "note": "出处由调研整理，未经人工复核；进入客户提案前需核验。",
+      "verified": false,
+      "kind_label": "文化事实"
+    },
+    {
+      "id": "prj_yitong_display_culture_translation",
+      "kind": "translation",
+      "title": "花窗的陈列转译",
+      "statement": "将花窗纹样做参数化分格，转译为可拆装的镂空背板屏风与中岛陈列台框景，纹样密度随构件受力与加工方式调整。",
+      "source_title": "项目设计转译",
+      "source_url": "",
+      "note": "现代展示设计解释，不作为历史事实陈述。",
+      "verified": true,
+      "kind_label": "设计转译"
+    }
+  ],
+  "turns": [
+    {
+      "id": "turn_yt_1",
+      "text": "我们要给门店做一套中岛陈列台和背板屏风，用苏州园林花窗做主题，要能拆装、多店复用。",
+      "intent": "DISCUSS",
+      "restatement": "我已经记录本轮意图，并会沿用当前 Brief 和已确认约束继续推进。",
+      "change_patch": {
+        "changes": {},
+        "preserve": [],
+        "constraints": []
+      },
+      "brief_patch": {
+        "confirmed": {},
+        "assumptions": {}
+      },
+      "brief_revision": 1,
+      "interpreter_mode": "fallback",
+      "correction_of": null,
+      "created_at": "2026-11-29T15:00:00+00:00"
+    },
+    {
+      "id": "turn_yt_2",
+      "text": "建议提取冰裂纹和海棠纹的分格逻辑，参数化生成镂空背板，不要整面照搬古窗。",
+      "intent": "DISCUSS",
+      "restatement": "我已经记录本轮意图，并会沿用当前 Brief 和已确认约束继续推进。",
+      "change_patch": {
+        "changes": {},
+        "preserve": [],
+        "constraints": []
+      },
+      "brief_patch": {
+        "confirmed": {},
+        "assumptions": {}
+      },
+      "brief_revision": 2,
+      "interpreter_mode": "fallback",
+      "correction_of": null,
+      "created_at": "2026-11-29T15:00:00+00:00"
+    },
+    {
+      "id": "turn_yt_3",
+      "text": "这个方向可以，背板用可回收板材，框架可拆装，先出陈列方案。",
+      "intent": "GENERATE",
+      "restatement": "我已经记录本轮意图，并会沿用当前 Brief 和已确认约束继续推进。",
+      "change_patch": {
+        "changes": {},
+        "preserve": [],
+        "constraints": []
+      },
+      "brief_patch": {
+        "confirmed": {},
+        "assumptions": {}
+      },
+      "brief_revision": 3,
+      "interpreter_mode": "fallback",
+      "correction_of": null,
+      "created_at": "2026-11-29T15:00:00+00:00"
+    }
+  ],
+  "versions": [
+    {
+      "id": "version_yt_v1",
+      "direction_id": "direction_prj_yitong_display",
+      "label": "V1",
+      "parent_version_id": null,
+      "brief_revision": 3,
+      "source_turn_id": "turn_yt_3",
+      "change_source_turn_id": null,
+      "changed_fields": {},
+      "preserved_fields": [],
+      "constraints": [],
+      "artifacts": [
+        {
+          "id": "artifact_image_yt_concept_a",
+          "kind": "image",
+          "url": "/api/workbench/assets/artifact_image_yt_concept_a",
+          "media_type": "image/png"
+        }
+      ],
+      "status": "reviewing",
+      "created_at": "2026-11-29T15:00:00+00:00"
+    },
+    {
+      "id": "version_yt_v2",
+      "direction_id": "direction_prj_yitong_display",
+      "label": "V2",
+      "parent_version_id": "version_yt_v1",
+      "brief_revision": 3,
+      "source_turn_id": "turn_yt_3",
+      "change_source_turn_id": null,
+      "changed_fields": {},
+      "preserved_fields": [],
+      "constraints": [],
+      "artifacts": [
+        {
+          "id": "artifact_image_yt_concept_b",
+          "kind": "image",
+          "url": "/api/workbench/assets/artifact_image_yt_concept_b",
+          "media_type": "image/png"
+        }
+      ],
+      "status": "reviewing",
+      "created_at": "2026-11-29T15:00:00+00:00"
+    },
+    {
+      "id": "version_yt_v3",
+      "direction_id": "direction_prj_yitong_display",
+      "label": "V3",
+      "parent_version_id": "version_yt_v2",
+      "brief_revision": 3,
+      "source_turn_id": "turn_yt_3",
+      "change_source_turn_id": null,
+      "changed_fields": {},
+      "preserved_fields": [],
+      "constraints": [],
+      "artifacts": [
+        {
+          "id": "artifact_image_yt_final",
+          "kind": "image",
+          "url": "/api/workbench/assets/artifact_image_yt_final",
+          "media_type": "image/png"
+        },
+        {
+          "id": "artifact_glb_yt_model",
+          "kind": "model_glb",
+          "url": "/api/workbench/assets/artifact_glb_yt_model",
+          "media_type": "model/gltf-binary",
+          "role": "final",
+          "input_mode": "image",
+          "reference_artifact_ids": [
+            "artifact_image_yt_final"
+          ],
+          "consistency_status": "pending",
+          "disclaimer": "概念模型，不是生产 CAD",
+          "material_status": "pbr"
+        }
+      ],
+      "status": "selected",
+      "created_at": "2026-11-29T15:00:00+00:00"
+    }
+  ],
+  "jobs": [],
+  "stage_gates": [
+    {
+      "stage": "capturing",
+      "status": "done",
+      "reason": "演示快照",
+      "updated_at": "2026-11-29T15:00:00+00:00"
+    },
+    {
+      "stage": "reviewing",
+      "status": "awaiting_confirmation",
+      "reason": "演示快照：V3 已锁定，待评审",
+      "updated_at": "2026-11-29T15:00:00+00:00"
+    }
+  ]
+}

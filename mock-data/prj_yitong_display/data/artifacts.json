@@ -1,0 +1,18 @@
+{
+  "artifact_image_yt_concept_a": {
+    "file": "files/yt_concept_A.png",
+    "media_type": "image/png"
+  },
+  "artifact_image_yt_concept_b": {
+    "file": "files/yt_concept_B.png",
+    "media_type": "image/png"
+  },
+  "artifact_image_yt_final": {
+    "file": "files/yt_final.png",
+    "media_type": "image/png"
+  },
+  "artifact_glb_yt_model": {
+    "file": "files/yt_model.glb",
+    "media_type": "model/gltf-binary"
+  }
+}

@@ -28,3 +28,30 @@ for (const id of guidedProjectIds) it(`${id} progressively reveals three stages 
   expect(screen.queryByText('01 · 文化原型')).not.toBeInTheDocument()
   expect(screen.getByRole('textbox', { name: '设计需求' })).toHaveValue('')
 })
+
+it('yitong project switches to the sustainability panel without losing the conversation', () => {
+  vi.useFakeTimers()
+  vi.spyOn(globalThis, 'fetch').mockImplementation(() => new Promise(() => {}))
+  render(<GuidedOfflineWorkbench workspace={{ project: { id: 'prj_yitong_display', name: '邑通 · 花窗陈列架' }, versions: [] } as unknown as Workspace} />)
+  fireEvent.click(screen.getByRole('button', { name: /试试这样说/ }))
+  fireEvent.click(screen.getByRole('button', { name: '发送' }))
+  act(() => vi.advanceTimersByTime(1000))
+  expect(screen.getByText('01 · 文化原型')).toBeInTheDocument()
+  const reference = screen.getAllByRole('img', { name: '冰裂纹漏窗 · AI 参考图' }).at(-1)!
+  expect(reference).toHaveAttribute('src', '/api/workbench/projects/prj_yitong_display/files/yt_heritage_1.png')
+  fireEvent.error(reference)
+  expect(screen.getAllByRole('img', { name: /冰裂纹漏窗 · AI 参考图（图片待补充）/ }).length).toBeGreaterThan(0)
+  fireEvent.click(screen.getByRole('button', { name: '可持续材料与施工' }))
+  expect(screen.getByRole('region', { name: '可持续材料与施工' })).toBeInTheDocument()
+  expect(screen.queryByText('01 · 文化原型')).not.toBeInTheDocument()
+  fireEvent.click(screen.getByRole('button', { name: '参数化纹样' }))
+  expect(screen.getByRole('region', { name: '参数化纹样' })).toBeInTheDocument()
+  fireEvent.click(screen.getByRole('button', { name: '文创方案' }))
+  expect(screen.getByText('01 · 文化原型')).toBeInTheDocument()
+  vi.restoreAllMocks()
+})
+
+it('other demo projects do not show the sustainability switch', () => {
+  render(<GuidedOfflineWorkbench workspace={{ project: { id: 'prj_suzhou_incense', name: 'x' }, versions: [] } as unknown as Workspace} />)
+  expect(screen.queryByRole('button', { name: '可持续材料与施工' })).not.toBeInTheDocument()
+})

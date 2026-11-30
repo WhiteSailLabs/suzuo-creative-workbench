@@ -1,0 +1,393 @@
+{
+ "updated": "2026-11-30",
+ "materials": [
+  {
+   "id": "fsc_plywood",
+   "name": "FSC认证胶合板",
+   "category": "板材",
+   "recyclability": "可回收性取决于胶粘剂体系，FSC认证管的是木材来源可持续(森林负责任经营)而非回收性本身；胶合板可物理拆解回收或作生物质燃料处理",
+   "eco_note": "定性优势：FSC产销监管链(CoC)认证确保投入材料有合格FSC声明、供应链可追溯；没有查到具体碳减排或回收率数字",
+   "process": [
+    "CNC铣削",
+    "激光切割"
+   ],
+   "limits": "未处理防火等级多为B2级(可燃)，阻燃处理后可提升到B1级；室内展具够用，户外需额外处理",
+   "cost_level": "中（定性判断，未找到与MDF直接比价来源）",
+   "sources": [
+    {
+     "title": "FSC助力企业进入负责任木材采购供应链",
+     "url": "https://www.cn.fsc.org/cn-zh/newsfeed/fsczhuliqiyejinrufuzerenmucaicaigougongyinglian"
+    },
+    {
+     "title": "FSC产品分类标准(含胶合板类别)",
+     "url": "https://cn.fsc.org/sites/default/files/2022-01/FSC-STD-40-004a_FSC%E4%BA%A7%E5%93%81%E5%88%86%E7%B1%BB%E4%B8%AD%E6%96%87%E7%BF%BB%E8%AF%91.pdf"
+    },
+    {
+     "title": "CNC/激光木材切割工艺",
+     "url": "https://www.gravotech.cn/applications/cnc-laser-wood-cutting"
+    }
+   ]
+  },
+  {
+   "id": "bamboo_laminate",
+   "name": "竹集成材",
+   "category": "板材",
+   "recyclability": "天然材料，生长周期3-5年，可回收/可降解",
+   "eco_note": "定性——可再生、减少木材砍伐；没有查到具体碳排放数字",
+   "process": [
+    "CNC铣削",
+    "激光切割"
+   ],
+   "limits": "高强度、耐压耐弯曲；防火等级未查到具体数字",
+   "cost_level": "低（建筑用竹胶板约30-40元/㎡，低于普通装饰密度板20-500元/㎡区间；注意家装覆膜竹木纤维集成墙板约100-300元/㎡是另一类产品，价格体系不能混用）",
+   "sources": [
+    {
+     "title": "竹集成材/竹制品介绍",
+     "url": "https://www.sohu.com/a/206816149_100008575"
+    },
+    {
+     "title": "密度板价格区间",
+     "url": "https://b2bwiki.baidu.com/article/d0rdvhpftjsnojp4nlh0"
+    },
+    {
+     "title": "竹胶板厂家及价格",
+     "url": "https://m.to8to.com/yezhu/v37903.html"
+    }
+   ]
+  },
+  {
+   "id": "rpet_felt",
+   "name": "再生PET毡板（再生聚酯纤维吸音毡）",
+   "category": "板材",
+   "recyclability": "BAUX Acoustic Felt：100%PET其中60-65%为消费后回收料，GRS认证(IOAS认可)，产品100%可回收；3form Sola Felt：50%消费后回收PET，官网标注Readily Recyclable(易回收)",
+   "eco_note": "品牌官方未公布具体碳减排数字；行业通用数据——美国塑料回收协会(APR)测算生产1公斤原生PET排放约2.23公斤CO2、再生PET约0.9公斤，减排约58-60%；多项LCA研究显示再生PET相比原生PET可降低40%-79%碳排放(视回收工艺和能源结构而定)",
+   "process": [
+    "冲切",
+    "热压成型",
+    "CNC铣削（不适合精细镂空，纤维毡易散边，更适合做屏风底层吸音芯材）"
+   ],
+   "limits": "不承重，室内用，不适合长期户外暴露；厂商宣称通过防火安全测试，但未查到具体欧洲明火等级代码；精细镂空花窗纹样需复合硬质材料做表层",
+   "cost_level": "高（中高档特种吸音材料，定性判断，未找到与MDF直接比价来源）",
+   "sources": [
+    {
+     "title": "BAUX Acoustic Felt Recycled PET",
+     "url": "https://www.baux.com/acoustic-products/materials/felt-recycled-pet/"
+    },
+    {
+     "title": "BAUX可持续性FAQ",
+     "url": "https://www.baux.com/faq/are-baux-acoustic-a-sustainable-product/"
+    },
+    {
+     "title": "3form Sola Felt材料页",
+     "url": "https://www.3-form.com/materials/sola-felt"
+    },
+    {
+     "title": "APR原生/再生PET碳排放数据",
+     "url": "https://cfsn.cn/news/detail/221/201230.html"
+    }
+   ]
+  },
+  {
+   "id": "honeycomb_paperboard",
+   "name": "蜂窝纸板/瓦楞纸板展架材料",
+   "category": "板材",
+   "recyclability": "纸基材料，多数类型可回收(堆肥/粉碎)；经蜡涂层/防水处理的较难回收",
+   "eco_note": "替代木箱可减重55%-75%、缓冲性能提升2-8倍（此数字针对木质包装箱替代场景，非展示道具场景专属，来源为行业资讯/专利文献非一手检测报告，引用需谨慎）",
+   "process": [
+    "冲压裁切",
+    "粘贴",
+    "激光切割（精细镂空受限，镂空面积过大会影响结构完整性）"
+   ],
+   "limits": "密度仅0.03-0.05g/cm³；承重数字多篇来源互相矛盾(100-500kg/㎡不等，均非检测报告)，可信度低，建议只用'轻质高强'定性描述；防火经处理可达B1级；户外耐候性差，湿度>70%会导致强度下降，需复合铝面板或FRP面板才能户外使用",
+   "cost_level": "低（定性判断，纸基材料通常低于木质板材，未找到与MDF直接比价来源）",
+   "sources": [
+    {
+     "title": "蜂窝纸板结构与性能",
+     "url": "https://b2bwiki.baidu.com/article/d1no5khftjsl9s9r3rog"
+    },
+    {
+     "title": "纸蜂窝夹芯板环保特性对比木箱",
+     "url": "https://baike.baidu.com/item/%E7%BA%B8%E8%9C%82%E7%AA%9D%E5%A4%B9%E8%8A%AF%E6%9D%BF/3683969"
+    },
+    {
+     "title": "户外纸蜂窝板耐候性局限说明",
+     "url": "https://www.echinagov.com/news/guotao/Article-fXreN1Y-3581.html"
+    }
+   ]
+  },
+  {
+   "id": "recycled_aluminum",
+   "name": "再生铝型材",
+   "category": "型材",
+   "recyclability": "铝可无限次回收不降解性能，行业公认事实；全球废铝回收效率约76%",
+   "eco_note": "国际铝业协会(IAI)数据：再生铝相比原铝生产节能约95%（原铝一次能耗186吉焦/吨 vs 再生铝8.3吉焦/吨，2019年测算）；中国再生铝相对原铝能耗降低95%、碳排放减少92%（人民日报引用数据）",
+   "process": [
+    "挤压成型(工厂预制)",
+    "现场切割/钻孔/卡扣组装（不适合做精细镂空雕花本体，花窗面板需嵌入铝型材框架，框架只负责结构）"
+   ],
+   "limits": "强度高、耐腐蚀(阳极氧化处理)、可用于户外",
+   "cost_level": "高（短期成本高于MDF约20-30%；铝型材系统单平米造价约400-1200元 vs 木结构500-1500元；但因可重复使用10年以上，重复使用5次以上总成本可降低60%——长期成本低于MDF）",
+   "sources": [
+    {
+     "title": "IAI Aluminium Recycling Factsheet",
+     "url": "https://international-aluminium.org/resources/aluminium-recycling-fact-sheet/"
+    },
+    {
+     "title": "人民日报：再生铝如何成为\"城市矿产\"",
+     "url": "https://paper.people.com.cn/zgcsb/pc/content/202507/28/content_30091030.html"
+    },
+    {
+     "title": "铝合金展架与木质展架成本对比",
+     "url": "http://bqedisplay.com/news/275484.html"
+    },
+    {
+     "title": "展台搭建材料成本对比",
+     "url": "https://www.crechan.com/article/5757372371484961.html"
+    }
+   ]
+  },
+  {
+   "id": "recycled_pp_hollow",
+   "name": "再生PP/HDPE中空板（万通板/塑料瓦楞板）",
+   "category": "板材",
+   "recyclability": "PP/HDPE均为热塑性塑料，可完全回收再利用，符合ROHS标准",
+   "eco_note": "定性——可反复周转使用50次以上；没有查到具体碳减排数字",
+   "process": [
+    "裁切",
+    "热压弯折",
+    "冲压（中空结构不适合CNC精细镂空雕花，切穿会露出中空腔体破坏强度和美观，更适合做大面积背板基材或结构件）"
+   ],
+   "limits": "轻质高强，重量仅为木箱1/3，防潮防腐抗冲击；普通型不阻燃，阻燃型号另购价格上浮",
+   "cost_level": "低（普通2-4mm板约3.5-8元/㎡，阻燃/防静电型约7-16元/㎡，明显低于MDF 20-500元/㎡区间，是本次调研成本最低的选项之一）",
+   "sources": [
+    {
+     "title": "中空板/万通板产品特性",
+     "url": "https://b2bwiki.baidu.com/encyclopedic/recyclable-hollow-board"
+    },
+    {
+     "title": "中空板价格行情",
+     "url": "https://m.gys.cn/ppsuliaobanj/4778199510.html"
+    }
+   ]
+  },
+  {
+   "id": "cork_board",
+   "name": "软木板材",
+   "category": "板材",
+   "recyclability": "栓皮栎树皮为可再生资源(剥皮不砍树)，软木本身可回收/可生物降解",
+   "eco_note": "定性——低碳足迹、可再生、可隔热；没有查到具体碳排放数字",
+   "process": [
+    "背胶/涂胶",
+    "模切",
+    "热压成型（中低精细度，不如CNC/激光木作适合极精细花窗纹样，软木颗粒压缩板偏软，细密镂空边缘易碎裂）"
+   ],
+   "limits": "不承重，隔音可降噪14-16分贝；天然软木未处理多为B2级或更低防火等级，需复合阻燃处理或无机材料复合才能达到B1级",
+   "cost_level": "中（定性判断，未找到与MDF直接比价来源）",
+   "sources": [
+    {
+     "title": "软木材料特性与装饰应用",
+     "url": "https://www.justeasy.cn/news/11900.html"
+    },
+    {
+     "title": "软木材料在室内装饰设计中的应用（学术文章）",
+     "url": "https://hanspub.org/journal/PaperInformation?paperID=89649"
+    },
+    {
+     "title": "木丝板/软木类防火等级对应场景",
+     "url": "https://www.leizu.com.cn/news/shownews.php?id=713"
+    }
+   ]
+  },
+  {
+   "id": "straw_board",
+   "name": "无醛秸秆板/麦秸板",
+   "category": "板材",
+   "recyclability": "农业废弃物(秸秆)制成，本身属于废弃物再利用",
+   "eco_note": "我国每年稻麦秸秆超7亿吨，多数被焚烧造成污染，秸秆制板可减少木材砍伐；厂商宣称\"甲醛释放量0.02mg/L\"，但原始出处为企业自述、非第三方检测报告链接，存疑不作为绝对事实引用",
+   "process": [
+    "热压成型(碎料+MDI胶)",
+    "CNC铣削/钻孔（表面光滑度接近MDF；激光切割因板材较厚密度较高需更高功率，未查到具体镂空雕花案例）"
+   ],
+   "limits": "无醛(MDI胶不含甲醛)；防火等级普通秸秆板经检测可达B2级，部分厂商声称可达A2级但未核实第三方检测报告",
+   "cost_level": "低（定向结构麦秸板OSSB比木质OSB生产成本降低约21%，来源为单篇资讯，未找到与MDF直接比价）",
+   "sources": [
+    {
+     "title": "农作物秸秆人造板发展历史和现状",
+     "url": "https://zhuanlan.zhihu.com/p/426608440"
+    },
+    {
+     "title": "麦秸板百度百科",
+     "url": "https://baike.baidu.com/item/%E9%BA%A6%E7%A7%B8%E6%9D%BF/5768364"
+    },
+    {
+     "title": "麦秸板防火耐水性能/世博会应用案例",
+     "url": "http://www.kolyte.com/package//support.asp?article=46"
+    }
+   ]
+  },
+  {
+   "id": "mycelium_material",
+   "name": "菌丝体材料（前沿方向，非当前可采购主材）",
+   "category": "其他",
+   "recyclability": "可降解、可堆肥，原料为菌丝体+农业废弃物基材",
+   "eco_note": "轻质(称比普通砖轻约50倍，来源为单篇文章非检测报告，谨慎引用)、隔音",
+   "process": [
+    "模具内生长成型（可塑性高，适合有机造型，不适合CNC/激光做精细镂空雕花）"
+   ],
+   "limits": "国内商业化供应商/成本数据均查不到，目前更多是设计研究/展览项目而非成熟商业建材，不建议作为可直接采购的主材，只能作为\"未来材料\"方向在答辩中提及",
+   "cost_level": "未知（无商业化成本数据）",
+   "sources": [
+    {
+     "title": "蘑菇菌丝体家具报道",
+     "url": "https://www.sohu.com/a/194765143_288591"
+    },
+    {
+     "title": "菌丝体复合材料综述(NCBI)",
+     "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10817536/"
+    }
+   ]
+  }
+ ],
+ "components": [
+  {
+   "id": "back_panel",
+   "name": "镂空花窗背板",
+   "function": "承担装饰与视觉通透，是花窗纹样的主要呈现载体",
+   "load": "几乎不承重，设计要点是防变形、防开裂、防边缘崩裂（镂空率高处应力集中），材料选择应优先考虑加工后尺寸稳定性而非抗压强度",
+   "baseline": {
+    "material": "门店道具常用MDF密度板喷漆，或亚克力雕刻",
+    "issue": "MDF多用脲醛树脂胶，甲醛可持续释放2-5年甚至更久，另有VOC排放；"
+   },
+   "candidates": [
+    {
+     "material_id": "fsc_plywood",
+     "verdict": "可行",
+     "reason": "CNC/激光镂空效果好、边缘光滑，尺寸稳定，适合精细花窗纹样"
+    },
+    {
+     "material_id": "bamboo_laminate",
+     "verdict": "可行",
+     "reason": "保持天然纹理美感，CNC/激光均可加工，成本低于传统密度板"
+    },
+    {
+     "material_id": "straw_board",
+     "verdict": "有条件可行",
+     "reason": "热压成型表面光滑接近MDF，但未查到具体镂空雕花案例，精细花窗纹样需打样验证"
+    },
+    {
+     "material_id": "rpet_felt",
+     "verdict": "不建议",
+     "reason": "纤维毡易散边，不适合精细镂空做背板主体，只适合作背板内层吸音复合材料"
+    },
+    {
+     "material_id": "recycled_pp_hollow",
+     "verdict": "不建议",
+     "reason": "中空结构镂空会露出腔体，破坏强度和美观"
+    }
+   ],
+   "recommend": "fsc_plywood"
+  },
+  {
+   "id": "countertop",
+   "name": "台面（中岛陈列台台面）",
+   "function": "承载陈列商品，提供可视可触的展示表面",
+   "load": "需要承重、耐磨，可能需要防刮防污（商业空间高频接触）；行业资讯提到展台设计预留20%-30%载荷安全系数（非国标，仅供方向参考）",
+   "baseline": {
+    "material": "MDF密度板贴木皮/烤漆，或亚克力台面",
+    "issue": "同样存在MDF甲醛VOC释放、亚克力难回收的问题，且台面高频磨损报废更快"
+   },
+   "candidates": [
+    {
+     "material_id": "bamboo_laminate",
+     "verdict": "可行",
+     "reason": "高强度、耐压耐弯曲，竹集成材作结构承重材料已有成熟应用"
+    },
+    {
+     "material_id": "fsc_plywood",
+     "verdict": "可行",
+     "reason": "经阻燃/耐磨处理可满足台面使用要求"
+    },
+    {
+     "material_id": "recycled_aluminum",
+     "verdict": "有条件可行",
+     "reason": "型材本身不做台面面材，但可做台面骨架支撑，需与面材复合"
+    },
+    {
+     "material_id": "honeycomb_paperboard",
+     "verdict": "不建议",
+     "reason": "承重数据来源存疑，不建议直接做台面，除非复合硬质贴面"
+    },
+    {
+     "material_id": "cork_board",
+     "verdict": "不建议",
+     "reason": "不承重"
+    }
+   ],
+   "recommend": "bamboo_laminate"
+  },
+  {
+   "id": "frame",
+   "name": "框架/立柱",
+   "function": "结构支撑核心，支撑背板和台面的整体骨架",
+   "load": "要求强度和刚性；拆装节点处应力集中；有展具行业资讯称三角形结构单元抗弯刚度是矩形结构3倍以上（定性参考，非检测报告）",
+   "baseline": {
+    "material": "木方/密度板龙骨，或纯钢结构",
+    "issue": "木质龙骨道具用后即弃浪费大；纯钢结构重量大，不利于门店频繁拆装搬运"
+   },
+   "candidates": [
+    {
+     "material_id": "recycled_aluminum",
+     "verdict": "可行",
+     "reason": "挤压成型工厂预制，插销式/螺栓式连接拆装方便，强度高耐腐蚀可反复使用多年，是可拆装陈列架框架的主流商业化选择"
+    },
+    {
+     "material_id": "bamboo_laminate",
+     "verdict": "有条件可行",
+     "reason": "可做轻型支撑，但结构刚性不如铝型材，需加粗截面"
+    }
+   ],
+   "recommend": "recycled_aluminum"
+  },
+  {
+   "id": "base",
+   "name": "底座/配重",
+   "function": "防止陈列架倾倒，提供整体稳定性",
+   "load": "常见做法：加宽底座扩大支撑面/内部配重(钢块、沙袋、水块)降低重心/连接固定(膨胀螺栓、地钉，适用于长期固定场景)；零售行业通用原则'重物放下层、高层展示配重底座、底座加宽'（常识性归纳，非检测标准）",
+   "baseline": {
+    "material": "钢板配重块或混凝土浇筑块",
+    "issue": "配重块多为一次性浇筑，道具报废后难以拆解复用，且运输重量大"
+   },
+   "candidates": [
+    {
+     "material_id": "recycled_aluminum",
+     "verdict": "可行",
+     "reason": "铝型材中空腔体可填充可拆卸配重模块，兼顾强度和可拆装复用"
+    },
+    {
+     "material_id": "recycled_pp_hollow",
+     "verdict": "有条件可行",
+     "reason": "可做配重块外壳容纳沙袋/水袋等可拆卸配重介质，比浇筑式配重更易拆装运输"
+    }
+   ],
+   "recommend": "recycled_aluminum"
+  },
+  {
+   "id": "connector",
+   "name": "连接件",
+   "function": "拆装节点的核心五金，实现背板/台面/框架/底座之间的可拆装连接",
+   "load": "反复拆装耐久性要求高；行业常见类型——直角连接件(固定直角结构)/旋转连接件(需角度调整)/卡扣式(铝型材系统标配，免工具快速拆装)；材质对比(定性参考，非检测数据)——镀铝较弱、铝合金强度成本均衡、不锈钢最耐用但加工难度高",
+   "baseline": {
+    "material": "普通五金螺丝+膨胀螺栓（一次性打孔固定）",
+    "issue": "一次性打孔的连接方式破坏板材结构，拆卸后背板/台面无法重复使用，是门店道具'一次用一次扔'的直接原因之一"
+   },
+   "candidates": [
+    {
+     "material_id": "recycled_aluminum",
+     "verdict": "可行",
+     "reason": "铝型材系统自带卡扣式连接件，免工具快速拆装，是实现'可拆装'设计诉求的关键构件"
+    }
+   ],
+   "recommend": "recycled_aluminum"
+  }
+ ]
+}

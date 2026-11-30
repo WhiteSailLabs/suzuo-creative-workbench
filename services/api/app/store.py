@@ -66,6 +66,7 @@ class MemoryStore:
         for snapshot in sorted(demo_root.glob("*/data/workspace.json")):
             workspace = json.loads(snapshot.read_text(encoding="utf-8"))
             manifest = json.loads(snapshot.with_name("artifacts.json").read_text(encoding="utf-8"))
+            missing_models: set[str] = set()
             for version in workspace.get("versions", []):
                 for artifact in version.get("artifacts", []):
                     saved = manifest.get(artifact["id"])
@@ -73,6 +74,17 @@ class MemoryStore:
                         target = (snapshot.parent.parent / saved["file"]).resolve()
                         if demo_root.resolve() in target.parents and target.is_file():
                             artifact["path"] = str(target)
+                        elif demo_root.resolve() in target.parents and artifact.get("kind") != "model_glb":
+                            # Image not delivered yet: keep the path so the asset
+                            # endpoint answers 404 and the UI shows a placeholder.
+                            artifact["path"] = str(target)
+                        elif artifact.get("kind") == "model_glb":
+                            missing_models.add(artifact["id"])
+                # A demo GLB that is not delivered yet is hidden, so the 3D tab
+                # degrades to its "no model" state instead of failing to load.
+                version["artifacts"] = [a for a in version.get("artifacts", []) if a["id"] not in missing_models]
+            if missing_models:
+                workspace["assets"] = [a for a in workspace.get("assets", []) if a.get("asset_id") not in missing_models]
             project_id = workspace["project"]["id"]
             if project_id in self.workspaces:
                 self.workspaces[project_id] = workspace
